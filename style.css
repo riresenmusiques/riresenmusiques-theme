@@ -1,0 +1,12 @@
+/*
+Theme Name: Riresenmusiques child theme
+Template: twentytwentyfour
+Version: 1.0
+*/
+body{
+    background:#FFF8F2;
+}
+.wp-block-template-part{
+    background:#fff;
+    border-bottom:3px solid #F5B800;
+}
